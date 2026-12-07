@@ -1,0 +1,95 @@
+{
+  "id": "9b64f848",
+  "url": "https://tools.simonwillison.net/datasette-release-notes",
+  "source": "simon-tools",
+  "tier": "A",
+  "title": "Datasette release notes to Markdown",
+  "summary": "Turns a Datasette changelog entry into Markdown for a GitHub release, resolving links against the docs site.",
+  "why": "Saves Datasette maintainers from hand-fixing reStructuredText links when cutting a release.",
+  "category": "dev-tools",
+  "subcategory": "formatters",
+  "tags": [
+    "datasette",
+    "markdown",
+    "changelog",
+    "github",
+    "rst",
+    "converter"
+  ],
+  "attrs": {
+    "cost": "free",
+    "access": "none",
+    "open_source": false,
+    "offline": false,
+    "device": [
+      "desktop",
+      "mobile"
+    ]
+  },
+  "dates": {
+    "first_seen": "2026-12-07",
+    "last_verified": "2026-12-07"
+  },
+  "status": "active",
+  "provenance": [
+    {
+      "source": "simon-tools",
+      "url": "https://tools.simonwillison.net/",
+      "item_url": "https://tools.simonwillison.net/datasette-release-notes",
+      "seen": "2026-12-07"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "creator-statement",
+      "url": "https://tools.simonwillison.net/"
+    }
+  ],
+  "ai_claim": "self-declared",
+  "quality": {
+    "confidence": 0.9032,
+    "classify_mode": "decide",
+    "decisions": {
+      "is_web_app": 0.96,
+      "is_free_to_use": 0.96,
+      "is_game": 0.01,
+      "is_chat_wrapper": 0.02,
+      "needs_sign_in": 0.03,
+      "is_open_source": 0.3,
+      "category": {
+        "choice": "dev-tools",
+        "p": 0.67
+      },
+      "cost": {
+        "choice": "free",
+        "p": 1.0
+      },
+      "ai_claim": {
+        "choice": "self-declared",
+        "p": 0.8
+      },
+      "listing_quality": {
+        "level": 2
+      }
+    },
+    "decide_model": "typesafe/jev-1.14-20261014",
+    "mentions": 1
+  },
+  "flags": [],
+  "fingerprint": {
+    "host": "tools.simonwillison.net",
+    "title": "Datasette release notes to Markdown",
+    "site_name": "",
+    "description": ""
+  },
+  "liveness": {
+    "failures": 0,
+    "last_check": "2026-12-07"
+  },
+  "image": {
+    "src": "https://tools.simonwillison.net/datasette-release-notes",
+    "alt": "Screenshot of Datasette release notes to Markdown",
+    "kind": "screenshot",
+    "taken": "2026-12-07"
+  }
+}

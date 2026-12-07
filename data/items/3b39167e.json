@@ -1,0 +1,94 @@
+{
+  "id": "3b39167e",
+  "url": "https://tools.simonwillison.net/week-progress",
+  "source": "simon-tools",
+  "tier": "A",
+  "title": "Week Progress",
+  "summary": "Shows how far through the current week you are as a percentage, with time elapsed and remaining, week start and end, and a choice of first day.",
+  "why": "Answers at a glance how much of the week is left, and lets you pick which day counts as the week's start.",
+  "category": "utilities",
+  "subcategory": "date-time",
+  "tags": [
+    "time",
+    "week",
+    "progress",
+    "clock",
+    "minimal"
+  ],
+  "attrs": {
+    "cost": "free",
+    "access": "none",
+    "open_source": false,
+    "offline": false,
+    "device": [
+      "desktop",
+      "mobile"
+    ]
+  },
+  "dates": {
+    "first_seen": "2026-12-07",
+    "last_verified": "2026-12-07"
+  },
+  "status": "active",
+  "provenance": [
+    {
+      "source": "simon-tools",
+      "url": "https://tools.simonwillison.net/",
+      "item_url": "https://tools.simonwillison.net/week-progress",
+      "seen": "2026-12-07"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "creator-statement",
+      "url": "https://tools.simonwillison.net/"
+    }
+  ],
+  "ai_claim": "self-declared",
+  "quality": {
+    "confidence": 0.9412,
+    "classify_mode": "decide",
+    "decisions": {
+      "is_web_app": 0.98,
+      "is_free_to_use": 0.98,
+      "is_game": 0.01,
+      "is_chat_wrapper": 0.02,
+      "needs_sign_in": 0.03,
+      "is_open_source": 0.37,
+      "category": {
+        "choice": "utilities",
+        "p": 0.69
+      },
+      "cost": {
+        "choice": "free",
+        "p": 1.0
+      },
+      "ai_claim": {
+        "choice": "self-declared",
+        "p": 0.97
+      },
+      "listing_quality": {
+        "level": 2
+      }
+    },
+    "decide_model": "typesafe/jev-1.14-20261014",
+    "mentions": 1
+  },
+  "flags": [],
+  "fingerprint": {
+    "host": "tools.simonwillison.net",
+    "title": "Week Progress",
+    "site_name": "",
+    "description": ""
+  },
+  "liveness": {
+    "failures": 0,
+    "last_check": "2026-12-07"
+  },
+  "image": {
+    "src": "https://tools.simonwillison.net/week-progress",
+    "alt": "Screenshot of Week Progress",
+    "kind": "screenshot",
+    "taken": "2026-12-07"
+  }
+}
